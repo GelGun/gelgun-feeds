@@ -89,12 +89,12 @@ def portal_class(product):
 TIKTOK_EXCLUDE_TITLES = {
     "AK47 Imitace Dřeva - Blaster na gelové kuličky",
     "Desert Eagle na gelové kuličky",
-    "Glock (Extra Blowback) pistole na gelové kuličky",
-    "Glock ČERVENO-ČERNÝ pistole na vodní gelové kuličky",
-    "GLOCK ČERVENO-ČERNÝ: Výhodný set",
+    "GG-18 (Extra Blowback) pistole na gelové kuličky",
+    "GG-18 ČERVENO-ČERNÝ pistole na vodní gelové kuličky",
+    "GG-18 ČERVENO-ČERNÝ: Výhodný set",
     "GelGun Imitace Taktického Tlumiče",
-    "HK416 Blaster na Gelové Kuličky",
-    "HK416: Výhodný set s 50 000 kuličkami",
+    "GG-416 ČERNÝ Blaster na Gelové Kuličky",
+    "GG-416 ČERNÝ: Výhodný set s 50 000 kuličkami",
     "M416 Mini Písková na gelové kuličky",
     "M416 TACTICAL - Černý Blaster na Gelové kuličky (PŘEDOBJEDNÁVKA)",
     "M416 TACTICAL: Výhodný set",
@@ -126,7 +126,7 @@ def _tt_text(s):
 # Secondary guard so future SKUs don't slip through (accessories are exempt,
 # except a realistic suppressor):
 _DARK_REALISTIC_KEYWORDS = ["čern", "tactical", "imitace dřeva", "desert eagle",
-                            "deagle", "blowback", "písková", "hk416"]
+                            "deagle", "blowback", "písková", "hk416", "gg-416"]
 
 
 def tiktok_excluded(product):
@@ -362,33 +362,33 @@ GOOGLE_EXCLUDE_HANDLES = {
 # camouflage finishes below are merchandised on the storefront but kept out of the
 # toy feed, and they have no ?view=safe page either.
 GOOGLE_REALISTIC_HANDLES = {
-    "hk416-blaster-na-gelove-kulicky", "hk416-vyhodny-set",
+    "gg-416-blaster-na-gelove-kulicky", "gg-416-vyhodny-set",
     "m416-tactical-cerny-blaster-na-gelove-kulicky", "m416-tactical-vyhodny-set",
     "m416-cerny-blaster-na-gelove-kulicky", "m416-cerny-blaster-vyhodny-set",
     "desert-eagle",
     "ak47-imitace-dreva-blaster-na-gelove-kulicky",
     "p90-mini-na-vodni-gelove-kulicky-cerna", "p90-mini-cerna-vyhodny-set",
-    "glock-cerveno-cerveny-pistole-na-vodni-gelove-kulicky", "glock-cerveno-cerny-vyhodny-set",
+    "gg-18-cerveno-cerveny-pistole-na-vodni-gelove-kulicky", "gg-18-cerveno-cerny-vyhodny-set",
     "m416-mini-piskova-na-gelove-kulicky",
-    "glock-extra-blowback-pistole-na-gelove-kulicky", "mp5",
+    "gg-18-extra-blowback-pistole-na-gelove-kulicky", "mp5",
 }
 
 # handle → feed title. Colour + size class, sentence case (Google's spec
 # discourages ALL-CAPS titles).
 GOOGLE_SAFE_TITLES = {
     # ── blasters, full size ───────────────────────────────────────────────────
-    "glock-modry":                                   "Krátký MODRÝ blaster na vodní gelové kuličky",
-    "glock-cerveny-novinka":                         "Krátký ČERVENÝ blaster na vodní gelové kuličky",
-    "glock-cerveno-cerveny-pistole-na-vodni-gelove-kulicky":
+    "gg-18-modry":                                   "Krátký MODRÝ blaster na vodní gelové kuličky",
+    "gg-18-cerveny-novinka":                         "Krátký ČERVENÝ blaster na vodní gelové kuličky",
+    "gg-18-cerveno-cerveny-pistole-na-vodni-gelove-kulicky":
                                                      "Červeno-černý kompaktní blaster na gelové kuličky",
-    "glock-extra-blowback-pistole-na-gelove-kulicky":"Maskáčový kompaktní blaster na gelové kuličky",
+    "gg-18-extra-blowback-pistole-na-gelove-kulicky":"Maskáčový kompaktní blaster na gelové kuličky",
     "desert-eagle":                                  "Velký kompaktní blaster na gelové kuličky",
     "m416-modra-pistole-na-vodni-gelove-kulicky":    "Dlouhý MODRÝ blaster na vodní gelové kuličky",
     "m416-cervena":                                  "Dlouhý ČERVENÝ blaster na vodní gelové kuličky",
     "m416-cerna-pistole-na-vodni-gelove-kulicky":    "Dlouhý ČERVENO-ČERNÝ blaster na vodní gelové kuličky",
     "m416-cerny-blaster-na-gelove-kulicky":          "Černý velký blaster na gelové kuličky",
     "m416-tactical-cerny-blaster-na-gelove-kulicky": "Černý velký blaster Pro na gelové kuličky",
-    "hk416-blaster-na-gelove-kulicky":               "Premium černý velký blaster na gelové kuličky",
+    "gg-416-blaster-na-gelove-kulicky":               "Premium černý velký blaster na gelové kuličky",
     "ak47-imitace-dreva-blaster-na-gelove-kulicky":  "Dřevěný blaster na gelové kuličky",
     "mp5":                                           "Graffiti blaster na gelové kuličky",
     "skd-gel-gun-zeleny":                            "Zelený svítící blaster na gelové kuličky",
@@ -419,23 +419,23 @@ GOOGLE_SAFE_TITLES = {
     "kyblik-na-kulicky-pouze-na-objednani":          "Kyblík na gelové kuličky",
     "lahvicka-na-gelove-kulicky":                    "Lahvička na gelové kuličky",
     "skladaci-lahvicka-na-gelove-kulicky-cerna":     "Skládací lahvička na gelové kuličky – černá",
-    "baterie-do-glocku":                             "Náhradní baterie pro kompaktní blaster",
+    "baterie-do-gg-18":                             "Náhradní baterie pro kompaktní blaster",
     "baterie-do-m416":                               "Náhradní baterie pro velký blaster",
-    "baterie-do-hk416":                              "Náhradní baterie pro Premium velký blaster",
+    "baterie-do-gg-416":                              "Náhradní baterie pro Premium velký blaster",
     "zasobnik-do-m416":                              "Zásobník na gelové kuličky s extra kapacitou",
-    "nahradni-zasobnik-pro-hk416":                   "Náhradní zásobník na gelové kuličky",
+    "nahradni-zasobnik-pro-gg-416":                   "Náhradní zásobník na gelové kuličky",
     # ── sets ──────────────────────────────────────────────────────────────────
-    "glock-modry-vyhodny-set":                       "BLASTER MODRÝ: Výhodný set",
-    "glock-cerveny-vyhodny-set":                     "BLASTER ČERVENÝ: Výhodný set",
-    "glock-cerveno-cerny-vyhodny-set":               "Červeno-černý kompaktní blaster: výhodný set",
-    "glock-vyhodny-set-pro-dva":                     "Kompaktní blastery: výhodný set pro dva",
+    "gg-18-modry-vyhodny-set":                       "BLASTER MODRÝ: Výhodný set",
+    "gg-18-cerveny-vyhodny-set":                     "BLASTER ČERVENÝ: Výhodný set",
+    "gg-18-cerveno-cerny-vyhodny-set":               "Červeno-černý kompaktní blaster: výhodný set",
+    "gg-18-vyhodny-set-pro-dva":                     "Kompaktní blastery: výhodný set pro dva",
     "m416-modra-vyhodny-set":                        "Modrý velký blaster: výhodný set",
     "m416-cervena-vyhodny-set":                      "Červený velký blaster: výhodný set",
     "m416-cerny-blaster-vyhodny-set":                "Černý velký blaster: výhodný set",
     "m416-cerveno-cerna-vyhodny-set":                "Červeno-černý velký blaster: výhodný set",
     "m416-tactical-vyhodny-set":                     "Černý velký blaster Pro: výhodný set",
     "m416-cervena-set-pro-2":                        "Modré velké blastery: výhodný set pro dva",
-    "hk416-vyhodny-set":                             "Premium černý velký blaster: výhodný set s 50 000 kuličkami",
+    "gg-416-vyhodny-set":                             "Premium černý velký blaster: výhodný set s 50 000 kuličkami",
     "p90-mini-modra-vyhodny-set":                    "Modrý kapesní blaster: výhodný set",
     "p90-mini-cerna-vyhodny-set":                    "Černý kapesní blaster: výhodný set",
     "stit-a-ruka-vyhodny-set-pro-superhrdiny":       "Štít a rukavice: výhodný set pro malé superhrdiny",
@@ -475,11 +475,11 @@ _G_FAMILY_DESC = {
 # Per-handle feature line, appended after the family block. Scrubbed of model
 # names, muzzle velocity, Joules and any airsoft/military framing.
 _G_FEATURES = {
-    "glock-modry":            "Lehký a skladný model do jedné ruky, dva režimy hry, tři zásobníky v balení.",
-    "glock-cerveny-novinka":  "Lehký a skladný model do jedné ruky, dva režimy hry, tři zásobníky v balení.",
-    "glock-cerveno-cerveny-pistole-na-vodni-gelove-kulicky":
+    "gg-18-modry":            "Lehký a skladný model do jedné ruky, dva režimy hry, tři zásobníky v balení.",
+    "gg-18-cerveny-novinka":  "Lehký a skladný model do jedné ruky, dva režimy hry, tři zásobníky v balení.",
+    "gg-18-cerveno-cerveny-pistole-na-vodni-gelove-kulicky":
                               "Lehký a skladný model do jedné ruky, dva režimy hry, tři zásobníky v balení.",
-    "glock-extra-blowback-pistole-na-gelove-kulicky":
+    "gg-18-extra-blowback-pistole-na-gelove-kulicky":
                               "Model do jedné ruky s výrazným pohybem těla při hře. Zásobník slouží zároveň jako baterie — žádné konektory.",
     "desert-eagle":           "Nejvýkonnější model do jedné ruky v nabídce. Dva zásobníky v balení.",
     "m416-modra-pistole-na-vodni-gelove-kulicky":
@@ -491,7 +491,7 @@ _G_FEATURES = {
                               "Nejoblíbenější velký model. Plně automatický režim, velký dosah, jednoduché ovládání i pro mladší hráče.",
     "m416-tactical-cerny-blaster-na-gelove-kulicky":
                               "Vybavená verze velkého modelu s doplňky v balení.",
-    "hk416-blaster-na-gelove-kulicky":
+    "gg-416-blaster-na-gelove-kulicky":
                               "Nejvybavenější model v nabídce — pevné tělo, vysoká kadence, kompletní výbava v balení.",
     "ak47-imitace-dreva-blaster-na-gelove-kulicky":
                               "Velký model s dřevěným dekorem. Plně automatický režim.",
@@ -525,7 +525,7 @@ _G_FEATURES = {
     "skladaci-lahvicka-na-gelove-kulicky-cerna":
                               "Skládací lahvička s kapacitou 1 100 kuliček.",
     "zasobnik-do-m416":       "Zásobník s extra kapacitou pro delší hru bez doplňování.",
-    "nahradni-zasobnik-pro-hk416":
+    "nahradni-zasobnik-pro-gg-416":
                               "Náhradní zásobník pro Premium velký model.",
     "stit-a-ruka-vyhodny-set-pro-superhrdiny":
                               "Štít 2v1, rukavice a 50 000 modrých gelových kuliček v jednom balení.",
@@ -584,8 +584,8 @@ def _google_family(handle, product):
             "maska-na-oblicej-na-objednavku", "ochranna-vesta-gel-gun",
             "elektricky-terc-pro-gel-gun", "kyblik-na-kulicky-pouze-na-objednani",
             "lahvicka-na-gelove-kulicky", "skladaci-lahvicka-na-gelove-kulicky-cerna",
-            "baterie-do-glocku", "baterie-do-m416", "baterie-do-hk416",
-            "zasobnik-do-m416", "nahradni-zasobnik-pro-hk416"):
+            "baterie-do-gg-18", "baterie-do-m416", "baterie-do-gg-416",
+            "zasobnik-do-m416", "nahradni-zasobnik-pro-gg-416"):
         return "accessory"
     return "blaster"
 
@@ -704,7 +704,7 @@ def google_link(item):
 # ── SAFE IMAGES ────────────────────────────────────────────────────
 # The safe PDPs render `safe.images` — neutral copies whose FILENAME carries no model
 # name. The feed must point at the same files, otherwise g:image_link ships
-# GLOCK_MODRY.jpg next to a title that deliberately never says "Glock".
+# GG-18_MODRY.jpg next to a title that deliberately never names the model.
 # Loaded once per run over GraphQL, reusing shopify.py's token. Falls back silently to
 # the product image if the lookup is unavailable, so feed generation never hard-fails.
 _SAFE_IMAGES = None

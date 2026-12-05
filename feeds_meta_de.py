@@ -49,6 +49,7 @@ MARKETS = {
 
 FAMILY = {
     "Dětské zbraně": "blaster",
+    "Gelové blastery": "blaster",
     "Gel Gun": "blaster",
     "Gelový blaster": "blaster",
     "Výhodné sety": "set",

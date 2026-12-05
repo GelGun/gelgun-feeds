@@ -39,6 +39,9 @@ OUTPUT_DIR     = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs"
 CATEGORY_MAP = {
     "Dětské zbraně":                    ("Toys & Games > Toys > Toy Weapons",
                                          "Hračky | Zbraně a pistole na kuličky"),
+    # New name for "Dětské zbraně" (rename Dec 2026). Keep both while it rolls out.
+    "Gelové blastery":                  ("Toys & Games > Toys > Toy Weapons",
+                                         "Hračky | Zbraně a pistole na kuličky"),
     "Gel Gun":                          ("Toys & Games > Toys > Toy Weapons",
                                          "Hračky | Zbraně a pistole na kuličky"),
     "Gelový blaster":                   ("Toys & Games > Toys > Toy Weapons",
@@ -59,7 +62,7 @@ ACCESSORY_TYPES = {"Příslušenství pro dětské zbraně", "Gelové kuličky a
 # their own category list (heureka-sekce.xml / zbozi categories.csv); the shared CATEGORY_MAP
 # text above did not match either list, and Heureka auto-filed our gel balls under "Kvetiny".
 # Heureka's own name contains a double space before the last "|"; it is kept exactly as published.
-BLASTER_TYPES_FEED = {"Dětské zbraně", "Gel Gun", "Gelový blaster", "Výhodné sety"}
+BLASTER_TYPES_FEED = {"Dětské zbraně", "Gelové blastery", "Gel Gun", "Gelový blaster", "Výhodné sety"}
 HEUREKA_CATEGORY = {
     "blaster":   "Heureka.cz | Hračky | Dětské zbraně a příslušenství  | Dětské zbraně",
     "accessory": "Heureka.cz | Hračky | Dětské zbraně a příslušenství  | Příslušenství pro dětské zbraně",
@@ -546,7 +549,7 @@ NO_GLASSES_TAG = "bez-bryli"
 
 # Product types that are always a blaster, even when the handle mentions "kulicky"
 # (e.g. "mp5-mini-modra-na-gelove-kulicky" is a blaster, not ammo).
-_BLASTER_TYPES = {"Dětské zbraně", "Gel Gun", "Gelový blaster"}
+_BLASTER_TYPES = {"Dětské zbraně", "Gelové blastery", "Gel Gun", "Gelový blaster"}
 
 
 def ships_without_glasses(handle, product):

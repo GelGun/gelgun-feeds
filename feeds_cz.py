@@ -55,6 +55,7 @@ ZBOZI_CAT_ACCESSORIES = "Dětské zboží | Hračky | Dětské zbraně a doplňk
 # feeds.CATEGORY_MAP; an unknown product_type falls back to the weapons path.
 CZ_CATEGORY_MAP = {
     "Dětské zbraně":                    (HEUREKA_CAT_WEAPONS, ZBOZI_CAT_WEAPONS),
+    "Gelové blastery":                  (HEUREKA_CAT_WEAPONS, ZBOZI_CAT_WEAPONS),
     "Gel Gun":                          (HEUREKA_CAT_WEAPONS, ZBOZI_CAT_WEAPONS),
     "Gelový blaster":                   (HEUREKA_CAT_WEAPONS, ZBOZI_CAT_WEAPONS),
     "Výhodné sety":                     (HEUREKA_CAT_WEAPONS, ZBOZI_CAT_WEAPONS),

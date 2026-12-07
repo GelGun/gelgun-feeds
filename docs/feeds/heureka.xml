@@ -99,7 +99,7 @@
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Příslušenství pro dětské zbraně</CATEGORYTEXT>
     <PRODUCTNO>maskazaklad</PRODUCTNO>
     <ITEMGROUP_ID>8267163336970</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>Modrá</VAL>
@@ -849,34 +849,6 @@
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>ZASILKOVNA_NA_ADRESU</DELIVERY_ID>
-      <DELIVERY_PRICE>99</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD>
-    </DELIVERY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>51965007986954</ITEM_ID>
-    <PRODUCTNAME>GG-18 ČERVENO-ČERNÝ pistole na vodní gelové kuličky</PRODUCTNAME>
-    <PRODUCT>GG-18 ČERVENO-ČERNÝ pistole na vodní gelové kuličky</PRODUCT>
-    <DESCRIPTION>Nejprodávanější mezi pistolemi, to je náš Gel Gun GG-18! Tahle gelová pistole je lehká a skladná, takže si ji s sebou můžeš jednoduše vzít kamkoliv. Tři zásobníky navíc zaručí dlouho trvající zábavu bez neustálého doplňování munice a s dvojitým režimem střelby si užiješ jak manuální, tak full-auto režim! 2 nezávislé mody střelby v jedné pistoli: manuální a elektrický Plně automatická střelba při pohonu baterií Střílí až 10 kuliček za vteřinu Kompaktní pistole do jedné či obou rukou Vše co potřebuješ v balení : kuličky, baterka, tlumič, baterie, 3 různé zásobníky i brýle. Jednoduché dobíjení baterie pomocí USB. Záruka a podpora v ČR. Oproti jiným modelům, tento nenabízí imitaci mířidla typu Red Dot. Má ale krásný design a lákavější cenu!</DESCRIPTION>
-    <URL>https://gel-gun.cz/products/gg-18-cerveno-cerveny-pistole-na-vodni-gelove-kulicky?variant=51965007986954</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/0669/7549/8506/files/GG-18CERVENO-CERNY.jpg?v=1795822749</IMGURL>
-    <PRICE_VAT>1349.00</PRICE_VAT>
-    <MANUFACTURER>GEL GUN</MANUFACTURER>
-    <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
-    <PRODUCTNO>gg18cc</PRODUCTNO>
-    <ITEMGROUP_ID>10277205475594</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
-    <PARAM>
-      <PARAM_NAME>Barva</PARAM_NAME>
-      <VAL>červeno-černá</VAL>
     </PARAM>
     <DELIVERY>
       <DELIVERY_ID>ZASILKOVNA_NA_ADRESU</DELIVERY_ID>

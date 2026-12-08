@@ -31,6 +31,7 @@ import re
 
 import requests
 
+import feeds      # is_gift_voucher: the digital voucher stays out of the catalogs
 import shopify
 
 OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "feeds")
@@ -139,7 +140,7 @@ def build(products, key):
     m = MARKETS[key]
     rows, skipped = [], []
     for p in products:
-        if not p.get("publishedOnPublication"):
+        if not p.get("publishedOnPublication") or feeds.is_gift_voucher(p):
             continue
         tr = {t["key"]: t["value"] for t in p[key]}
         title = (tr.get("title") or "").strip()

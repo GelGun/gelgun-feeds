@@ -146,6 +146,30 @@ def tiktok_excluded(product):
 # ─────────────────────────────────────────────────────────────────────────────
 # Shopify fetch
 # ─────────────────────────────────────────────────────────────────────────────
+# Digital gift voucher ("Dárkový poukaz", SKUs GG-POUKAZ-<value>, live 8 Dec 2026).
+# Not a physical product: it is kept out of every feed. Without this, Heureka and
+# Zbozi would list it under blasters (unknown product type) and the ad catalogs
+# would show the Czech Kč picture in every market. Works on REST products
+# (product_type, variants list) and on the GraphQL nodes of feeds_meta_de
+# (productType, variants.nodes).
+GIFT_VOUCHER_TYPE = "dárkové poukazy"
+GIFT_VOUCHER_HANDLE = "darkovy-poukaz"
+GIFT_VOUCHER_SKU = "GG-POUKAZ-"
+
+
+def is_gift_voucher(product):
+    ptype = (product.get("product_type") or product.get("productType") or "").strip().lower()
+    if ptype == GIFT_VOUCHER_TYPE:
+        return True
+    if (product.get("handle") or "").startswith(GIFT_VOUCHER_HANDLE):
+        return True
+    variants = product.get("variants") or []
+    if isinstance(variants, dict):
+        variants = variants.get("nodes") or []
+    return any((v.get("sku") or "").upper().startswith(GIFT_VOUCHER_SKU)
+               for v in variants if isinstance(v, dict))
+
+
 def fetch_published_products():
     products, since_id = [], 0
     while True:
@@ -158,7 +182,7 @@ def fetch_published_products():
         since_id = batch[-1]["id"]
         if len(batch) < 250:
             break
-    return [p for p in products if p.get("published_at")]
+    return [p for p in products if p.get("published_at") and not is_gift_voucher(p)]
 
 
 # ─────────────────────────────────────────────────────────────────────────────

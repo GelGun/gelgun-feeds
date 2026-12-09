@@ -99,7 +99,7 @@
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Příslušenství pro dětské zbraně</CATEGORYTEXT>
     <PRODUCTNO>maskazaklad</PRODUCTNO>
     <ITEMGROUP_ID>8267163336970</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>Modrá</VAL>
@@ -1272,7 +1272,7 @@
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
     <PRODUCTNO>gg18-blowback</PRODUCTNO>
     <ITEMGROUP_ID>10463736004874</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <DELIVERY>
       <DELIVERY_ID>ZASILKOVNA_NA_ADRESU</DELIVERY_ID>
       <DELIVERY_PRICE>99</DELIVERY_PRICE>

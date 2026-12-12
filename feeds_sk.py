@@ -102,6 +102,7 @@ def load_sk_text(handles):
 _PRICE_Q = """
 query($h:String!){
   productByHandle(handle:$h){
+    publishedInContext(context:{country:SK})
     variants(first:100){ nodes{
       legacyResourceId
       contextualPricing(context:{country:SK}){
@@ -125,8 +126,15 @@ def _admin_sk_prices(handle):
     HTTP 403 to GitHub's runners from time to time (12 Dec 2026: every .js request
     refused, the feed came out empty and the whole publish was blocked)."""
     d = _gql(_PRICE_Q, {"h": handle})["productByHandle"]
+    if d is None:
+        return None          # the Admin API does not know the handle: caller may fall back
+    if d.get("publishedInContext") is False:
+        # Not sold in the Slovak market. The storefront used to answer 404 here, which
+        # kept the product out of the feed; keep that.
+        print(f"  - {handle}: not published for SK, left out")
+        return {}
     out = {}
-    for v in ((d or {}).get("variants") or {}).get("nodes", []):
+    for v in (d.get("variants") or {}).get("nodes", []):
         cp = v.get("contextualPricing") or {}
         price = _cents(cp.get("price"))
         if price:
@@ -148,17 +156,19 @@ def _storefront_sk_prices(handle):
 def load_sk_prices(handles):
     """handle -> {variant_id(str): {'price': cents, 'compare_at': cents|None}} in EUR.
 
-    Admin API first; the live /sk-sk/ storefront only as a fallback for a handle the
-    Admin API gave nothing for. Either way the price is Shopify's own EUR price,
-    never converted, and a variant with no EUR price is still skipped by build()."""
+    Admin API first. The live /sk-sk/ storefront is a fallback only when the Admin
+    lookup failed or did not know the handle. When the Admin API answered, its answer
+    is final, also when it holds no EUR price: the storefront .js carries no currency,
+    so it must never stand in for a price the Admin API reported in another currency.
+    A variant with no EUR price is skipped by build()."""
     out = {}
     for h in handles:
-        prices = {}
+        prices = None
         try:
             prices = _admin_sk_prices(h)
         except Exception as e:                                   # noqa: BLE001
             print(f"  ! sk admin price lookup failed for {h}: {e}")
-        if not prices:
+        if prices is None:
             try:
                 prices = _storefront_sk_prices(h)
             except Exception as e:                               # noqa: BLE001

@@ -8,7 +8,8 @@ Emits docs/feeds/google-sk.xml: the same 29 items as google.xml, but
     page H1
   • DESCRIBED from the Slovak safe.description intro plus generated family copy —
     NOT from safe.features. See the note above _SK_FAMILY_DESC for why
-  • priced in EUR, read from the live /sk-sk/ storefront rather than converted
+  • priced in EUR from Shopify's Slovak price list (Admin API contextualPricing,
+    storefront .js as fallback), never converted
 
 Product selection is shared with feeds.py — this module never decides on its own
 which products may be published. It calls feeds.google_excluded().
@@ -98,20 +99,72 @@ def load_sk_text(handles):
     return out
 
 
+_PRICE_Q = """
+query($h:String!){
+  productByHandle(handle:$h){
+    variants(first:100){ nodes{
+      legacyResourceId
+      contextualPricing(context:{country:SK}){
+        price{ amount currencyCode } compareAtPrice{ amount currencyCode } }
+    }}
+  }
+}
+"""
+
+
+def _cents(money):
+    """{'amount': '37.95', 'currencyCode': 'EUR'} -> 3795; anything not EUR -> None."""
+    if not money or money.get("currencyCode") != SK_CURRENCY or not money.get("amount"):
+        return None
+    return int(round(float(money["amount"]) * 100))
+
+
+def _admin_sk_prices(handle):
+    """Slovak-market prices from Shopify's own price list (Admin API). Same source as
+    feeds_meta_de.py; it does not depend on the public storefront, which answers
+    HTTP 403 to GitHub's runners from time to time (12 Dec 2026: every .js request
+    refused, the feed came out empty and the whole publish was blocked)."""
+    d = _gql(_PRICE_Q, {"h": handle})["productByHandle"]
+    out = {}
+    for v in ((d or {}).get("variants") or {}).get("nodes", []):
+        cp = v.get("contextualPricing") or {}
+        price = _cents(cp.get("price"))
+        if price:
+            out[str(v["legacyResourceId"])] = {
+                "price": price, "compare_at": _cents(cp.get("compareAtPrice"))}
+    return out
+
+
+def _storefront_sk_prices(handle):
+    r = requests.get(f"https://{SK_DOMAIN}{SK_PATH}/products/{handle}.js",
+                     headers=UA, timeout=40)
+    if r.status_code != 200:
+        print(f"  ! sk storefront price fetch {handle} -> HTTP {r.status_code}")
+        return {}
+    return {str(v["id"]): {"price": v["price"], "compare_at": v.get("compare_at_price")}
+            for v in r.json()["variants"]}
+
+
 def load_sk_prices(handles):
-    """handle -> {variant_id(str): {'price': cents, 'compare_at': cents|None}} in EUR."""
+    """handle -> {variant_id(str): {'price': cents, 'compare_at': cents|None}} in EUR.
+
+    Admin API first; the live /sk-sk/ storefront only as a fallback for a handle the
+    Admin API gave nothing for. Either way the price is Shopify's own EUR price,
+    never converted, and a variant with no EUR price is still skipped by build()."""
     out = {}
     for h in handles:
+        prices = {}
         try:
-            r = requests.get(f"https://{SK_DOMAIN}{SK_PATH}/products/{h}.js",
-                             headers=UA, timeout=40)
-            if r.status_code != 200:
-                print(f"  ! sk price fetch {h} -> HTTP {r.status_code}")
-                continue
-            out[h] = {str(v["id"]): {"price": v["price"], "compare_at": v.get("compare_at_price")}
-                      for v in r.json()["variants"]}
+            prices = _admin_sk_prices(h)
         except Exception as e:                                   # noqa: BLE001
-            print(f"  ! sk price fetch failed for {h}: {e}")
+            print(f"  ! sk admin price lookup failed for {h}: {e}")
+        if not prices:
+            try:
+                prices = _storefront_sk_prices(h)
+            except Exception as e:                               # noqa: BLE001
+                print(f"  ! sk storefront price fetch failed for {h}: {e}")
+        if prices:
+            out[h] = prices
     return out
 
 

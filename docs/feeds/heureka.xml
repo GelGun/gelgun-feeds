@@ -558,7 +558,7 @@
     <EAN>0792649296165</EAN>
     <PRODUCTNO>gg18cerveny</PRODUCTNO>
     <ITEMGROUP_ID>8332532252938</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>červená</VAL>
@@ -689,7 +689,7 @@
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
     <PRODUCTNO>M416CC</PRODUCTNO>
     <ITEMGROUP_ID>10007884300554</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>červeno-černá</VAL>
@@ -845,7 +845,7 @@
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Příslušenství pro dětské zbraně</CATEGORYTEXT>
     <PRODUCTNO>BOTTLE2</PRODUCTNO>
     <ITEMGROUP_ID>10179162800394</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>
@@ -1410,7 +1410,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565449023754</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <DELIVERY>
       <DELIVERY_ID>ZASILKOVNA_NA_ADRESU</DELIVERY_ID>
       <DELIVERY_PRICE>0</DELIVERY_PRICE>
@@ -1487,7 +1487,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565469634826</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>
@@ -1514,7 +1514,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565484740874</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>červeno-černá</VAL>
@@ -1541,7 +1541,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565484773642</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>modrá</VAL>
@@ -1568,7 +1568,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565484806410</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>červená</VAL>
@@ -1649,7 +1649,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565484937482</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>
@@ -1667,19 +1667,19 @@
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>53354406641930</ITEM_ID>
-    <PRODUCTNAME>M416 ČERVENO-ČERNÁ: Výhodný set pro dva</PRODUCTNAME>
-    <PRODUCT>M416 ČERVENO-ČERNÁ: Výhodný set pro dva</PRODUCT>
-    <DESCRIPTION>Oblíbený set pro dva za výhodnou cenu! Set obsahuje: 2× M416 ČERVENO-ČERNÝ blaster na vodní gelové kuličky 4× Vodní gelové kuličky (7-8 mm) – oranžové (10 000 ks) Vše, co potřebujete do akce ve dvou, v jednom balení. USB dobíjení, záruka a podpora v ČR.</DESCRIPTION>
+    <PRODUCTNAME>M416 ČERNÁ: Výhodný set pro dva</PRODUCTNAME>
+    <PRODUCT>M416 ČERNÁ: Výhodný set pro dva</PRODUCT>
+    <DESCRIPTION>Oblíbený set pro dva za výhodnou cenu! Set obsahuje: 2× M416 ČERNÝ blaster na vodní gelové kuličky 4× Vodní gelové kuličky (7-8 mm) – oranžové (10 000 ks) Vše, co potřebujete do akce ve dvou, v jednom balení. USB dobíjení, záruka a podpora v ČR.</DESCRIPTION>
     <URL>https://gel-gun.cz/products/m416-cervena-set-pro-2?variant=53354406641930</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/0669/7549/8506/files/m416-cerveno-cerna-pro-dva-main.jpg?v=1797027464</IMGURL>
-    <PRICE_VAT>2249.00</PRICE_VAT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/0669/7549/8506/files/m416-cerna-pro-dva-main.jpg?v=1797409901</IMGURL>
+    <PRICE_VAT>2390.00</PRICE_VAT>
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565484970250</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
-      <VAL>červeno-černá</VAL>
+      <VAL>černá</VAL>
     </PARAM>
     <DELIVERY>
       <DELIVERY_ID>ZASILKOVNA_NA_ADRESU</DELIVERY_ID>
@@ -1884,6 +1884,29 @@
       <DELIVERY_ID>Z_BOX</DELIVERY_ID>
       <DELIVERY_PRICE>79</DELIVERY_PRICE>
       <DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD>
+    </DELIVERY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>54382680342794</ITEM_ID>
+    <PRODUCTNAME>MP5: Výhodný set</PRODUCTNAME>
+    <PRODUCT>MP5: Výhodný set</PRODUCT>
+    <DESCRIPTION>MP5 samopal na gelové kuličky ve výhodném setu! Nakupte vše, co potřebujete, za výhodnou cenu. Set obsahuje: MP5 samopal na gelové kuličky Barel s gelovými kuličkami – barevný mix (50 000 ks) Lahvička na gelové kuličky MP5 s pevným polymerovým tělem a úsťovou rychlostí až 33 m/s. V balení navíc najdete vše, co potřebujete do akce. Průhledný zásobník na 150 kuliček – vždy vidíš, kolik kuliček zbývá. Příslušenství v balení: imitace red dotu, svítilna s palcovým přepínačem, grip, imitace tlumiče a ochranné brýle. Lze střílet i pěnovými náboji – jsou v balení. Jednoduché dobíjení baterie pomocí USB . Záruka a podpora v ČR.</DESCRIPTION>
+    <URL>https://gel-gun.cz/products/mp5-vyhodny-set?variant=54382680342794</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/0669/7549/8506/files/mp5-vyhodny-set-main.jpg?v=1797410629</IMGURL>
+    <PRICE_VAT>1790.00</PRICE_VAT>
+    <MANUFACTURER>GEL GUN</MANUFACTURER>
+    <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
+    <ITEMGROUP_ID>10779829960970</ITEMGROUP_ID>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY>
+      <DELIVERY_ID>ZASILKOVNA_NA_ADRESU</DELIVERY_ID>
+      <DELIVERY_PRICE>0</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>0</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD>
     </DELIVERY>
   </SHOPITEM>
 </SHOP>

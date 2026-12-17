@@ -69,7 +69,7 @@
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Doplňky k dětským zbraním</CATEGORYTEXT>
     <PRODUCTNO>maskazaklad</PRODUCTNO>
     <ITEMGROUP_ID>8267163336970</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>Modrá</VAL>
@@ -87,7 +87,7 @@
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Doplňky k dětským zbraním</CATEGORYTEXT>
     <PRODUCTNO>maskaprofi</PRODUCTNO>
     <ITEMGROUP_ID>8267163336970</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>Červená</VAL>
@@ -268,7 +268,7 @@
     <EAN>0792649296127</EAN>
     <PRODUCTNO>M416RED</PRODUCTNO>
     <ITEMGROUP_ID>8302813905162</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>červená</VAL>
@@ -545,7 +545,7 @@
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Doplňky k dětským zbraním</CATEGORYTEXT>
     <PRODUCTNO>BOTTLE2</PRODUCTNO>
     <ITEMGROUP_ID>10179162800394</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>
@@ -703,7 +703,7 @@
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Doplňky k dětským zbraním</CATEGORYTEXT>
     <PRODUCTNO>M416-BN</PRODUCTNO>
     <ITEMGROUP_ID>10359945068810</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Varianta produktu</PARAM_NAME>
       <VAL>Set baterie a nabíječka</VAL>
@@ -930,7 +930,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565466358026</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>červená</VAL>
@@ -947,7 +947,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565469634826</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>
@@ -981,7 +981,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565484773642</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>modrá</VAL>
@@ -1049,7 +1049,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565484937482</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>

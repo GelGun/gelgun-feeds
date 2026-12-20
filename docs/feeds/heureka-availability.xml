@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item_list>
   <item id="44597142356234">
-    <stock_quantity>68</stock_quantity>
+    <stock_quantity>67</stock_quantity>
   </item>
   <item id="44639930253578">
     <stock_quantity>1</stock_quantity>
@@ -13,13 +13,13 @@
     <stock_quantity>90</stock_quantity>
   </item>
   <item id="44645627298058">
-    <stock_quantity>174</stock_quantity>
+    <stock_quantity>173</stock_quantity>
   </item>
   <item id="44646339379466">
     <stock_quantity>10</stock_quantity>
   </item>
   <item id="44646340296970">
-    <stock_quantity>49</stock_quantity>
+    <stock_quantity>48</stock_quantity>
   </item>
   <item id="44646340329738">
     <stock_quantity>16</stock_quantity>
@@ -112,9 +112,9 @@
     <stock_quantity>20</stock_quantity>
   </item>
   <item id="54409874080010">
-    <stock_quantity>138</stock_quantity>
+    <stock_quantity>137</stock_quantity>
   </item>
   <item id="54409874112778">
-    <stock_quantity>110</stock_quantity>
+    <stock_quantity>109</stock_quantity>
   </item>
 </item_list>

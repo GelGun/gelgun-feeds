@@ -1909,4 +1909,60 @@
       <DELIVERY_PRICE_COD>39</DELIVERY_PRICE_COD>
     </DELIVERY>
   </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>54409874080010</ITEM_ID>
+    <PRODUCTNAME>M416 MINI – blaster na gelové kuličky – Červený</PRODUCTNAME>
+    <PRODUCT>M416 MINI – blaster na gelové kuličky – Červený</PRODUCT>
+    <DESCRIPTION>M416 v Mini velikosti, v červené nebo modré. Střílí gelové kuličky i pěnové šipky, takže se dá hrát, i když kuličky ještě bobtnají ve vodě. V balení je baterie 7,4 V s USB kabelem, lahvička s nástavcem, 10 pěnových šipek, vzorek kuliček i ochranné brýle. Klíčové vlastnosti Kuličky i pěnové šipky 30–35 m/s, do 0,15 J Baterie 7,4 V, nabíjení přes USB Pojistka Ochranné brýle v balení Záruka &amp; podpora v ČR</DESCRIPTION>
+    <URL>https://gel-gun.cz/products/m416-mini?variant=54409874080010</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/0669/7549/8506/files/m416-mini-cerveny-bile-pozadi-1x1.jpg?v=1797722240</IMGURL>
+    <PRICE_VAT>490.00</PRICE_VAT>
+    <MANUFACTURER>GEL GUN</MANUFACTURER>
+    <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
+    <PRODUCTNO>m416-mini-cerveny</PRODUCTNO>
+    <ITEMGROUP_ID>10784401195274</ITEMGROUP_ID>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <PARAM>
+      <PARAM_NAME>Barva</PARAM_NAME>
+      <VAL>Červený</VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>ZASILKOVNA_NA_ADRESU</DELIVERY_ID>
+      <DELIVERY_PRICE>99</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD>
+    </DELIVERY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>54409874112778</ITEM_ID>
+    <PRODUCTNAME>M416 MINI – blaster na gelové kuličky – Modrý</PRODUCTNAME>
+    <PRODUCT>M416 MINI – blaster na gelové kuličky – Modrý</PRODUCT>
+    <DESCRIPTION>M416 v Mini velikosti, v červené nebo modré. Střílí gelové kuličky i pěnové šipky, takže se dá hrát, i když kuličky ještě bobtnají ve vodě. V balení je baterie 7,4 V s USB kabelem, lahvička s nástavcem, 10 pěnových šipek, vzorek kuliček i ochranné brýle. Klíčové vlastnosti Kuličky i pěnové šipky 30–35 m/s, do 0,15 J Baterie 7,4 V, nabíjení přes USB Pojistka Ochranné brýle v balení Záruka &amp; podpora v ČR</DESCRIPTION>
+    <URL>https://gel-gun.cz/products/m416-mini?variant=54409874112778</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/0669/7549/8506/files/m416-mini-modry-bile-pozadi-1x1.jpg?v=1797722245</IMGURL>
+    <PRICE_VAT>490.00</PRICE_VAT>
+    <MANUFACTURER>GEL GUN</MANUFACTURER>
+    <CATEGORYTEXT>Heureka.cz | Hračky | Dětské zbraně a příslušenství | Dětské zbraně</CATEGORYTEXT>
+    <PRODUCTNO>m416-mini-modry</PRODUCTNO>
+    <ITEMGROUP_ID>10784401195274</ITEMGROUP_ID>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <PARAM>
+      <PARAM_NAME>Barva</PARAM_NAME>
+      <VAL>Modrý</VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>ZASILKOVNA_NA_ADRESU</DELIVERY_ID>
+      <DELIVERY_PRICE>99</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>138</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>118</DELIVERY_PRICE_COD>
+    </DELIVERY>
+  </SHOPITEM>
 </SHOP>

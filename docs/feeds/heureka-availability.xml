@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item_list>
   <item id="44597142356234">
-    <stock_quantity>69</stock_quantity>
+    <stock_quantity>68</stock_quantity>
   </item>
   <item id="44639930253578">
     <stock_quantity>1</stock_quantity>
@@ -110,5 +110,11 @@
   </item>
   <item id="54382680342794">
     <stock_quantity>20</stock_quantity>
+  </item>
+  <item id="54409874080010">
+    <stock_quantity>138</stock_quantity>
+  </item>
+  <item id="54409874112778">
+    <stock_quantity>110</stock_quantity>
   </item>
 </item_list>

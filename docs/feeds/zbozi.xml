@@ -87,7 +87,7 @@
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Doplňky k dětským zbraním</CATEGORYTEXT>
     <PRODUCTNO>maskaprofi</PRODUCTNO>
     <ITEMGROUP_ID>8267163336970</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>Červená</VAL>
@@ -527,7 +527,7 @@
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <PRODUCTNO>M416C</PRODUCTNO>
     <ITEMGROUP_ID>10178749923594</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>
@@ -581,7 +581,7 @@
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <PRODUCTNO>AKDREVO</PRODUCTNO>
     <ITEMGROUP_ID>10278410518794</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>52176486629642</ITEM_ID>
@@ -947,7 +947,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565469634826</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>
@@ -1066,7 +1066,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10565484970250</ITEMGROUP_ID>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <PARAM>
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>černá</VAL>
@@ -1115,7 +1115,7 @@
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <PRODUCTNO>MK7-TAC</PRODUCTNO>
     <ITEMGROUP_ID>10679588520202</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>53990608437514</ITEM_ID>
@@ -1128,7 +1128,7 @@
     <MANUFACTURER>GEL GUN</MANUFACTURER>
     <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
     <ITEMGROUP_ID>10684475834634</ITEMGROUP_ID>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>54190177190154</ITEM_ID>
@@ -1234,5 +1234,19 @@
       <PARAM_NAME>Barva</PARAM_NAME>
       <VAL>Modrý</VAL>
     </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>54419481723146</ITEM_ID>
+    <PRODUCTNAME>M416 MINI: Výhodný set pro dva</PRODUCTNAME>
+    <PRODUCT>M416 MINI: Výhodný set pro dva</PRODUCT>
+    <DESCRIPTION>Červená proti modré – souboj pro dva hned po rozbalení! Dvě M416 MINI a k nim zásoba kuliček na dlouho, za výhodnou cenu. Set obsahuje: 1× M416 MINI – červená 1× M416 MINI – modrá Barel s gelovými kuličkami – barevný mix (50 000 ks) 2× Lahvička na gelové kuličky navíc Každá M416 MINI má v balení vlastní ochranné brýle, baterii s USB kabelem, lahvičku s nástavcem, 10 pěnových šipek a vzorek kuliček. Hrát můžete hned, ve dvou. Střílí gelové kuličky i pěnové šipky . Rychlost 30–35 m/s, energie do 0,15 J. Náhradní lahvičky si naplníte předem a při hře jen vyměníte. Funkční pojistka. Dobíjení baterie přes USB . Záruka a podpora v ČR.</DESCRIPTION>
+    <URL>https://gel-gun.cz/products/m416-mini-set-pro-dva?variant=54419481723146</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/0669/7549/8506/files/m416-mini-vyhodny-set-pro-dva-main.jpg?v=1797855713</IMGURL>
+    <PRICE_VAT>1390.00</PRICE_VAT>
+    <MANUFACTURER>GEL GUN</MANUFACTURER>
+    <CATEGORYTEXT>Dětské zboží | Hračky | Dětské zbraně a doplňky | Dětské zbraně</CATEGORYTEXT>
+    <PRODUCTNO>m416-mini-set-pro-dva</PRODUCTNO>
+    <ITEMGROUP_ID>10786346762506</ITEMGROUP_ID>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
   </SHOPITEM>
 </SHOP>

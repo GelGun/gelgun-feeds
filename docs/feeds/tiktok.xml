@@ -73,7 +73,7 @@
       <g:description>Opatrnosti není nikdy dost, a tahle maska bezpečně ochrání celý tvůj obličej od zásahů gelovými kuličkami. Masku máme k dostání ve dvou barvách - modré a červené, stačí si jen vybrat, nasadit a jít do akce!</g:description>
       <g:link>https://gel-gun.cz/products/maska-na-oblicej-na-objednavku?variant=44639930319114</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0669/7549/8506/files/MASKA_NOW.jpg?v=1742672335</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>349.00 CZK</g:price>
       <g:brand>GEL GUN</g:brand>
       <g:condition>new</g:condition>
@@ -844,6 +844,22 @@
       <g:condition>new</g:condition>
       <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Toy Weapons</g:google_product_category>
       <g:mpn>m416-mini-modry</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>54419481723146</g:id>
+      <g:item_group_id>10786346762506</g:item_group_id>
+      <g:title>M416 MINI: Výhodný set pro dva</g:title>
+      <g:description>Červená proti modré – souboj pro dva hned po rozbalení! Dvě M416 MINI a k nim zásoba kuliček na dlouho, za výhodnou cenu. Set obsahuje: 1× M416 MINI – červená 1× M416 MINI – modrá Barel s gelovými kuličkami – barevný mix (50 000 ks) 2× Lahvička na gelové kuličky navíc Každá M416 MINI má v balení vlastní ochranné brýle, baterii s USB kabelem, lahvičku s nástavcem, 10 pěnových šipek a vzorek kuliček. Hrát můžete hned, ve dvou. Střílí gelové kuličky i pěnové šipky . Rychlost 30–35 m/s, energie do 0,15 J. Náhradní lahvičky si naplníte předem a při hře jen vyměníte. Funkční pojistka. Dobíjení baterie přes USB . Záruka a podpora v ČR.</g:description>
+      <g:link>https://gel-gun.cz/products/m416-mini-set-pro-dva?variant=54419481723146</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0669/7549/8506/files/m416-mini-vyhodny-set-pro-dva-main.jpg?v=1797855713</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2278.00 CZK</g:price>
+      <g:sale_price>1390.00 CZK</g:sale_price>
+      <g:brand>GEL GUN</g:brand>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Toy Weapons</g:google_product_category>
+      <g:mpn>m416-mini-set-pro-dva</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
   </channel>

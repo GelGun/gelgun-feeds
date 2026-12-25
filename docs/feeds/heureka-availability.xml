@@ -10,13 +10,13 @@
     <stock_quantity>7</stock_quantity>
   </item>
   <item id="44646340296970">
-    <stock_quantity>29</stock_quantity>
+    <stock_quantity>27</stock_quantity>
   </item>
   <item id="44646340329738">
     <stock_quantity>9</stock_quantity>
   </item>
   <item id="44723744473354">
-    <stock_quantity>137</stock_quantity>
+    <stock_quantity>136</stock_quantity>
   </item>
   <item id="44876374442250">
     <stock_quantity>49</stock_quantity>
@@ -40,16 +40,16 @@
     <stock_quantity>9</stock_quantity>
   </item>
   <item id="51594245013770">
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
   </item>
   <item id="52381996646666">
-    <stock_quantity>7</stock_quantity>
+    <stock_quantity>6</stock_quantity>
   </item>
   <item id="52381999431946">
     <stock_quantity>2</stock_quantity>
   </item>
   <item id="52382000873738">
-    <stock_quantity>28</stock_quantity>
+    <stock_quantity>24</stock_quantity>
   </item>
   <item id="52387616194826">
     <stock_quantity>11</stock_quantity>
@@ -65,9 +65,6 @@
   </item>
   <item id="53216530563338">
     <stock_quantity>3</stock_quantity>
-  </item>
-  <item id="53243499348234">
-    <stock_quantity>1</stock_quantity>
   </item>
   <item id="53354406543626">
     <stock_quantity>9</stock_quantity>
